@@ -1,4 +1,4 @@
-### Max Texture Resolution for ***pilot parts***
+Max Texture Resolution for ***pilot parts***
 ### **Grapple**
 - body **4096x2048**
 - head **4096x2048**
